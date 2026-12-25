@@ -1,10 +1,11 @@
-"""Leo Wants a Pillow: write the suitcase line to /output."""
+"""Unzipping Strangers: write the suitcase line to /output."""
 
 import os
 
 LINE = (
-    "leo, 6, hid inside me at 4:30 with a torch and your airport mints. "
-    "his mum found everyone else an hour ago. he wants a pillow now"
+    "the best man hid the rings in my front pocket at 2:45 and forgot "
+    "which suitcase i was. the ceremony starts in twenty minutes. "
+    "he is now unzipping strangers"
 )
 
 
